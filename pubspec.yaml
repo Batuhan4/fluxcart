@@ -1,0 +1,29 @@
+name: ecommerce_flutter
+description: "A cross-platform (iOS & Android) mobile e-commerce application using the Flutter framework. The application will feature a clean, minimalist, and intuitive user interface designed to provide a seamless and engaging shopping experience. The core functionality will cover the entire customer journey, from product discovery and browsing to a secure checkout process and user account management."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  equatable: ^2.0.7
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  get_it: ^8.2.0
+  go_router: ^16.2.5
+  http: ^1.2.2
+  image_picker: ^1.1.2
+  flutter_dotenv: ^5.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - lib/images/

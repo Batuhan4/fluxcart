@@ -1,3 +1,4 @@
+🏆 FluxCart won 1st place at FlutterUp, a coding marathon organized by Flutter Ankara , and Dev Codex .
 # FluxCart
 
 FluxCart is a polished, cross-platform shopping experience built with Flutter. It showcases a modern catalog, an AI-powered virtual try-on workflow, and a clean architecture that keeps domain, data, and presentation layers easy to extend.
